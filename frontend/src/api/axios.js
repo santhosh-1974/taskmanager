@@ -3,7 +3,7 @@ import axios from 'axios';
 // The backend runs on port 5000, Vite runs on 5173 by default
 // We need to either proxy or provide the full URL. We'll provide the full URL.
 const api = axios.create({
-    baseURL: 'http://localhost:5000/api/v1',
+    baseURL: 'https://taskmanager-yzoc.onrender.com',
     withCredentials: true, // Needed if cookies are used on the backend
 });
 
